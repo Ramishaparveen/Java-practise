@@ -18,3 +18,4 @@ public enum Department {
 
 // Added some code
 // CODE 1
+// Code 2
